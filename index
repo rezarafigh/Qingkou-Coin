@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qingkou Coin - The Meme Coin of Epic Flood Gains</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ffd700;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+        .cta-button {
+            background: #ffd700;
+            color: #000;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: url('https://via.placeholder.com/1920x1080/1e3c72/ffd700?text=Qingkou+Flood+Logo') no-repeat center/cover; /* Replace with your meme coin image URL */
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .hero-content {
+            z-index: 1;
+            max-width: 800px;
+        }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+        }
+        .about, .tokenomics, .history {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 2rem 0;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: #ffd700;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card h3 {
+            color: #ffd700;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            text-align: center;
+            padding: 2rem 0;
+        }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .social-links a {
+            color: #fff;
+            font-size: 1.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">$QINGKOU</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#tokenomics">Tokenomics</a></li>
+                <li><a href="#buy">Buy Now</a></li>
+            </ul>
+            <a href="#buy" class="cta-button">Get $QINGKOU</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Battle of Qingkou Coin</h1>
+            <p>The Meme Coin Where Armies Drown, But Your Gains Flood In! 🌊⚔️</p>
+            <a href="#buy" class="cta-button">Join the Flood – Buy Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="container about">
+        <h2>What is $QINGKOU?</h2>
+        <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto;">
+            $QINGKOU is the ultimate meme coin inspired by the legendary 897 CE Battle of Qingkou. When warlord Yang Xingmi unleashed a dam-busting flood on his rivals, 50,000 troops went under – but legends (and pumps) were born! 
+            <br><br>
+            We're tokenizing that chaos: Fair launch on Ethereum, community-driven, zero taxes. Ride the wave of history's wildest upset. Total supply: 1,000,000,000 $QINGKOU. Liquidity locked. Renounced ownership. Because in crypto, like in ancient China, one flood changes everything.
+        </p>
+    </section>
+
+    <section id="history" class="container history">
+        <h2>The Epic Backstory</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Yang's Masterstroke</h3>
+                <p>Outnumbered? No problem. Breach the dam, drown the enemy army at the Huai River ford. Victory from the depths!</p>
+            </div>
+            <div class="card">
+                <h3>Zhu's Epic L</h3>
+                <p>50,000 soldiers lost to a surprise tsunami. The warlord who dreamed of empires? Rudely awakened by water.</p>
+            </div>
+            <div class="card">
+                <h3>Meme Legacy</h3>
+                <p>From Tang dynasty drama to crypto lore. $QINGKOU: Where historical HODLers unite against the bears.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tokenomics" class="container tokenomics">
+        <h2>Tokenomics – Simple & Savage</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Total Supply</h3>
+                <p>1,000,000,000 $QINGKOU</p>
+            </div>
+            <div class="card">
+                <h3>Liquidity</h3>
+                <p>100% Burned & Locked – No Rug Pulls Here</p>
+            </div>
+            <div class="card">
+                <h3>Taxes</h3>
+                <p>0% Buy/Sell – Pure Flood Speed</p>
+            </div>
+            <div class="card">
+                <h3>Contract</h3>
+                <p>Coming Soon: Deployed on Ethereum. Verify on Etherscan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="buy" class="hero" style="height: auto; padding: 5rem 0; background: none;">
+        <div class="container">
+            <h2 style="text-align: center;">Ready to Dive In?</h2>
+            <p style="text-align: center; font-size: 1.2rem;">Buy $QINGKOU on Uniswap (ETH). Wallet: MetaMask. Don't get drowned – HODL the wave!</p>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="https://app.uniswap.org/#/swap?outputCurrency=0x...QINGKOU_CONTRACT" class="cta-button" style="font-size: 1.5rem; padding: 1rem 2rem;">Swap for $QINGKOU</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://twitter.com/QingkouCoin">🐦 X (Twitter)</a>
+                <a href="https://t.me/QingkouCoin">📱 Telegram</a>
+                <a href="https://discord.gg/Qingkou">💬 Discord</a>
+            </div>
+            <p>&copy; 2025 Qingkou Coin. Not financial advice. DYOR. The flood is coming – will you swim or sink?</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add some wave animation for fun
+        const waves = document.createElement('div');
+        waves.style.cssText = 'position: fixed; bottom: 0; left: 0; width: 100%; height: 100px; background: url("data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1000 100\'><path fill=\'%23fff\' opacity=\'0.1\' d=\'M0,50 Q250,0 500,50 T1000,50 V100 H0 Z\'/></svg>"); z-index: -1; animation: wave 10s linear infinite;';
+        document.body.appendChild(waves);
+    </script>
+</body>
+</html>
